@@ -1,0 +1,19 @@
+# Prompts Configuration File
+# Version: 1.0.0
+# Last Updated: 2024-12-15
+
+categorization:
+  version: "1.0"
+  system_role: ""
+  user_template: |
+    
+  
+  temperature: 0.0
+  max_tokens: 50
+
+#versioning & A/B testing
+metadata:
+  last_updated: "2024-12-15"
+  author: "Seung"
+  notes: |
+    Version 1.0 of judge prompt added more specific evaluation criteria and improved endings
